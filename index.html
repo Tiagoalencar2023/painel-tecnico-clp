@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Painel Técnico CLP · CPU 1214C</title>
+<style>
+/* VOICE: etiqueta técnica, direta
+IDEA: placa de identificação de painel elétrico
+PICTURE: a etiqueta grande no centro
+COLOUR/TYPE: branco, preto, cinza; Hanken Grotesk
+LAYOUT: uma coluna, centralizada */
+:root{color-scheme:light dark;--bg:light-dark(#fff,#1a1a19);--ink:light-dark(#111,#f2f2f0);--pl:light-dark(#d8d8d4,#2c2c2a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 "Hanken Grotesk",system-ui,sans-serif;min-height:100vh;display:grid;place-items:center;padding:24px 16px}
+main{width:100%;max-width:560px;text-align:center}
+.plate{background:var(--pl);padding:clamp(16px,5vw,32px);border-radius:6px}
+.plate img{display:block;width:100%;height:auto;background:#fff;border-radius:3px}
+h1{font-size:clamp(24px,6vw,34px);line-height:1.1;margin:28px 0 8px;text-wrap:balance}
+.pn{font-size:20px;font-weight:600;letter-spacing:.02em;white-space:nowrap}
+p{margin:6px 0}
+</style><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;600;700&display=swap"></head>
+<body><main>
+<div class="plate"><img src="etiqueta.png" alt="Etiqueta: CPU 1214C DC/DC/DC"></div>
+<h1>CLP Siemens S7-1200 G2 CPU 1214C</h1>
+<p class="pn">6ES7214-1AH50-0XB0</p>
+<p>DC/DC/DC</p>
+<p style="margin-top:24px;font-size:14px;opacity:.6">Painel Técnico CLP</p>
+</main></body></html>
